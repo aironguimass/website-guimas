@@ -1,0 +1,15 @@
+.dock {
+  position: fixed; left: 50%; bottom: max(22px, env(safe-area-inset-bottom)); transform: translateX(-50%);
+  display: flex; gap: 6px; padding: 6px; z-index: 30; max-width: calc(100vw - 24px);
+  background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 999px; backdrop-filter: blur(14px);
+}
+.dock__btn {
+  appearance: none; border: 0; background: transparent; color: rgba(255, 255, 255, 0.72);
+  font: 500 14px/1 system-ui, 'Segoe UI', sans-serif; letter-spacing: 0.02em;
+  padding: 11px 18px; min-height: 40px; border-radius: 999px; cursor: pointer; transition: background .2s, color .2s;
+  white-space: nowrap;
+}
+.dock__btn:hover, .dock__btn:focus-visible { background: rgba(255, 255, 255, 0.1); color: #fff; outline: none; }
+.dock__btn:focus-visible { box-shadow: 0 0 0 2px rgba(255,255,255,.5); }
+@media (max-width: 520px) { .dock { gap: 2px; } .dock__btn { padding: 10px 10px; font-size: 12px; } }

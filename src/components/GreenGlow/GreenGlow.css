@@ -1,0 +1,35 @@
+/*
+From Uiverse.io by satyamchaudharydev - https://uiverse.io/satyamchaudharydev/quick-chicken-50
+MIT License, Copyright (c) satyamchaudharydev (satyam)
+*/
+
+/* Base comum: forma, cor e brilho. Tamanho e posição ficam em cada classe. */
+.green-glow {
+  position: fixed;
+  border-radius: 90%;
+  background: radial-gradient(
+    circle,
+    rgba(55, 255, 139, 0.45) 20%,
+    rgba(55, 255, 139, 0.12)30%,
+    rgba(55, 255, 139, 0) 45%
+  );
+  filter: drop-shadow(0 0 23px #37ff8b);
+  pointer-events: none;
+  z-index: 6;
+}
+
+/* Canto superior esquerdo: 260 x 260 px. */
+.green-glow--top-left {
+  width: 260px;
+  height: 260px;
+  top: -110px;
+  left: -145px;
+}
+
+/* Borda direita, a meio: 200 x 200 px. */
+.green-glow--right-middle {
+  width: 250px;
+  height: 500px;
+  top: 220px;
+  right: -160px;
+}

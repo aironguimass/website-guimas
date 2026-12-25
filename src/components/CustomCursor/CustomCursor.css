@@ -1,0 +1,56 @@
+.custom-cursor,
+.cursor-tint {
+  position: fixed;
+  top: 0;
+  left: 0;
+  border-radius: 50%;
+  pointer-events: none;
+  opacity: 0;
+  transition:
+    width 0.35s ease,
+    height 0.35s ease,
+    margin 0.35s ease,
+    opacity 0.3s ease;
+  will-change: transform;
+}
+
+.custom-cursor {
+  z-index: 9999;
+  width: 44px;
+  height: 44px;
+  margin: -22px 0 0 -22px;
+  border: 1.5px solid rgba(55, 255, 139, 0.7);
+  background: transparent;
+  box-shadow:
+    0 0 18px rgba(55, 255, 139, 0.22),
+    inset 0 0 14px rgba(55, 255, 139, 0.12);
+  mix-blend-mode: normal;
+}
+
+.cursor-tint {
+  z-index: 9998;
+  width: 44px;
+  height: 44px;
+  margin: -22px 0 0 -22px;
+  background: radial-gradient(circle, #37ff8b 0%, #37ff8b 58%, rgba(55, 255, 139, 0) 100%);
+  mix-blend-mode: darken;
+}
+
+.custom-cursor.is-on,
+.cursor-tint.is-on {
+  opacity: 1;
+}
+
+.cursor-hide-tool .custom-cursor,
+.cursor-hide-tool .cursor-tint,
+.custom-cursor.is-hidden,
+.cursor-tint.is-hidden {
+  opacity: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .custom-cursor,
+  .cursor-tint {
+    transition: none;
+  }
+}

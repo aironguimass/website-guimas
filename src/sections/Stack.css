@@ -1,0 +1,72 @@
+.sec.stack {
+  min-height: auto;
+  padding: clamp(70px, 6vh, 72px) 0 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  overflow: hidden;
+}
+
+.stack__intro {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  max-width: 100%;
+  margin: 0 var(--pad) clamp(40px, 1.2vh, 12px);
+}
+
+.stack__intro .title {
+  font-family: "Fredoka One", system-ui, sans-serif;
+  font-weight: 400;
+  font-size: clamp(28px, 3.6vw, 52px);
+  letter-spacing: -0.02em;
+}
+
+.stack__eyebrow {
+  margin: 0 0 10px;
+  font-size: 10.5px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #fff;
+}
+
+.stack__globe {
+  position: relative;
+  z-index: 2;
+  flex: none;
+  width: 100%;
+  height: clamp(540px, 74vh, 700px);
+}
+
+.stack-globe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: transparent;
+  touch-action: pan-y;
+}
+
+@media (max-width: 760px) {
+  .sec.stack {
+    min-height: auto;
+    padding: clamp(64px, 10vh, 96px) 0 0;
+    display: block;
+  }
+
+  .stack__intro {
+    min-height: auto;
+    max-width: none;
+    padding: 0;
+  }
+
+  .stack__globe {
+    flex: none;
+    width: 100%;
+    height: clamp(440px, 66vh, 580px);
+  }
+
+  .stack .num {
+    display: none;
+  }
+}

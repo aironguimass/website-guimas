@@ -1,0 +1,168 @@
+/* From Uiverse.io by Botwe-Felix5820 - https://uiverse.io/Botwe-Felix5820/nasty-deer-97
+MIT License, Copyright (c) Botwe-Felix5820 */
+/* From Uiverse.io by Itskrish01 - https://uiverse.io/Itskrish01/shaggy-eel-44
+MIT License, Copyright (c) Itskrish01 (itsKrish01) */
+
+.social-links {
+  list-style: none;
+  position: fixed;
+  left: clamp(10px, 1.6vw, 26px);
+  bottom: clamp(14px, 3vh, 28px);
+  z-index: 45;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+}
+
+.social-links__item {
+  position: relative;
+  margin: 4px 0;
+}
+
+.social-links__shake {
+  display: flex;
+}
+
+.social-links__item:hover .social-links__shake {
+  animation: social-links-shake 0.3s linear infinite both;
+}
+
+@keyframes social-links-shake {
+  0% {
+    transform: translate(0);
+  }
+
+  20% {
+    transform: translate(-2px, 2px);
+  }
+
+  40% {
+    transform: translate(-2px, -2px);
+  }
+
+  60% {
+    transform: translate(2px, 2px);
+  }
+
+  80% {
+    transform: translate(2px, -2px);
+  }
+
+  100% {
+    transform: translate(0);
+  }
+}
+
+.social-links__link {
+  --social-glow: 255 255 255;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 58px;
+  height: 58px;
+  padding: 17px;
+  box-sizing: border-box;
+  border: none;
+  border-radius: 9999px;
+  backdrop-filter: blur(16px);
+  background: linear-gradient(to top right, rgb(0 0 0 / 0.6), rgb(0 0 0 / 0.4));
+  box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+  color: #fff;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0, 0, 0.2, 1);
+}
+
+.social-links__link:hover {
+  transform: scale(1.1);
+  background: linear-gradient(to top right, rgb(255 255 255 / 0.1), rgb(0 0 0 / 0.4));
+  box-shadow: 0 25px 50px -12px rgb(var(--social-glow) / 0.35);
+}
+
+.social-links__link:active {
+  transform: scale(0.95) rotate(0deg);
+}
+
+.social-links__link:focus-visible {
+  outline: 2px solid rgba(242, 245, 250, 0.9);
+  outline-offset: 3px;
+}
+
+.social-links__item:nth-child(1) .social-links__link:hover {
+  transform: scale(1.1) rotate(3deg);
+}
+
+.social-links__item:nth-child(2) .social-links__link:hover {
+  transform: scale(1.1) rotate(2deg);
+}
+
+.social-links__item:nth-child(3) .social-links__link:hover {
+  transform: scale(1.1) rotate(-2deg);
+}
+
+.social-links__item:nth-child(4) .social-links__link:hover {
+  transform: scale(1.1) rotate(2deg);
+}
+
+.social-links__shine {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, transparent, rgb(255 255 255 / 0.1), transparent);
+  transform: translateX(-100%);
+  transition: transform 0.7s cubic-bezier(0, 0, 0.2, 1);
+}
+
+.social-links__link:hover .social-links__shine {
+  transform: translateX(100%);
+}
+
+.social-links__icon {
+  position: relative;
+  z-index: 10;
+  display: flex;
+  color: #fff;
+  transition: color 0.3s cubic-bezier(0, 0, 0.2, 1);
+}
+
+.social-links__link:hover .social-links__icon {
+  color: rgb(255 255 255 / 0.9);
+}
+
+.social-links__icon svg {
+  width: 24px;
+  height: 24px;
+  display: block;
+}
+
+.social-links__link[data-social="linkedin"] {
+  --social-glow: 10 102 194;
+}
+
+.social-links__link[data-social="instagram"] {
+  --social-glow: 225 48 108;
+}
+
+.social-links__link[data-social="whatsapp"] {
+  --social-glow: 37 211 102;
+}
+
+@media (max-width: 700px) {
+  .social-links__item {
+    margin: 3px 0;
+  }
+
+  .social-links__link {
+    width: 41px;
+    height: 41px;
+    padding: 11px;
+  }
+
+  .social-links__icon svg {
+    width: 17px;
+    height: 17px;
+  }
+}

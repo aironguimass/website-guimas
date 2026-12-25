@@ -1,0 +1,47 @@
+[
+  {
+    "id": "01-charme",
+    "title": "Salão Charme",
+    "type": "web",
+    "url": "https://charmeirene.com.br",
+    "logo": "/logos/charme.jpg",
+    "cover": "/images/projects/charme-laptop.jpg",
+    "shot": "/shots/charme-home.jpg",
+    "stack": ["React", "Vite", "ASP.NET Core"],
+    "summary": "Desenvolvimento front-end e API. Suporte e evolução contínua em produção.",
+    "role": ""
+  },
+  {
+    "id": "g-bank",
+    "title": "G-Bank",
+    "type": "flutter",
+    "demo": "/demos/g-bank/index.html",
+    "logo": "/logos/gbank.png",
+    "cover": "/images/projects/gbank-photo.jpg",
+    "stack": ["Flutter", "Dart", "Provider", "HTTP"],
+    "summary": "Carteira digital com cartões, histórico de transações e conversor de moedas.",
+    "role": "Projeto académico"
+  },
+  {
+    "id": "lega",
+    "title": "Lega",
+    "type": "flutter",
+    "demo": "/demos/lega/index.html",
+    "logo": "/logos/lega.jpg",
+    "cover": "/images/projects/lega-stadium.jpg",
+    "stack": ["Flutter", "Dart", "C#", "SQL Server"],
+    "summary": "Gestão de torneios: equipas, jogadores, jogos e classificação.",
+    "role": "Projeto académico (PBL)"
+  },
+  {
+    "id": "attend",
+    "title": "ATTEND",
+    "type": "web",
+    "kind": "Site & APP",
+    "logo": "/logos/attend.png",
+    "cover": "/images/projects/attend-laptop.jpg",
+    "stack": ["Kotlin", "Android", "React", "Firebase", "Firestore Rules"],
+    "summary": "Registo de presenças universitárias por QR, com app Android para alunos e professores e web para administração.",
+    "role": "Projeto final académico (PBL)"
+  }
+]

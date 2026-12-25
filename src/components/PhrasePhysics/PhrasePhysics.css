@@ -1,0 +1,74 @@
+.hero__phrases {
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  pointer-events: none;
+}
+
+.phrase {
+  position: absolute;
+  left: 0;
+  top: 0;
+  display: block;
+  white-space: nowrap;
+  line-height: 1;
+  opacity: 0;
+  will-change: transform;
+  text-shadow: 0 2px 20px rgba(0, 0, 0, 0.45);
+}
+
+.hero__phrases.is-ready .phrase {
+  opacity: 1;
+  transition: opacity 0.5s ease;
+}
+
+.phrase--greet {
+  color: rgba(242, 245, 250, 0.74);
+  font-size: clamp(16px, 1.5vw, 22px);
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+
+.phrase--name {
+  color: #f2f5fa;
+  font-family: "Fredoka One", system-ui, sans-serif;
+  font-size: clamp(30px, 3.4vw, 56px);
+  font-weight: 400;
+  letter-spacing: -0.035em;
+}
+
+.phrase--dev {
+  color: rgba(242, 245, 250, 0.62);
+  font-family: "Fredoka One", system-ui, sans-serif;
+  font-size: clamp(20px, 2.1vw, 32px);
+  font-weight: 400;
+  letter-spacing: -0.01em;
+}
+
+.phrase--focus {
+  color: #f2f5fa;
+  font-family: "Fredoka One", system-ui, sans-serif;
+  font-size: clamp(30px, 3.4vw, 56px);
+  font-weight: 400;
+  letter-spacing: -0.035em;
+}
+
+@media (max-width: 900px) {
+  .phrase--greet {
+    font-size: 13px;
+  }
+
+  .phrase--name {
+    font-size: clamp(18px, 5.4vw, 24px);
+    letter-spacing: -0.02em;
+  }
+
+  .phrase--dev {
+    font-size: clamp(13px, 3.6vw, 16px);
+  }
+
+  .phrase--focus {
+    font-size: clamp(17px, 5vw, 22px);
+    letter-spacing: -0.02em;
+  }
+}

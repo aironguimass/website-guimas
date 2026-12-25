@@ -1,0 +1,9 @@
+[
+  { "name": "C#", "level": 3, "projects": ["01-charme", "lega"] },
+  { "name": "JavaScript", "level": 4, "projects": ["01-charme", "attend"] },
+  { "name": "Kotlin", "level": 2, "projects": ["attend"] },
+  { "name": "React", "level": 4, "projects": ["01-charme", "attend"] },
+  { "name": "Flutter", "level": 3, "projects": ["g-bank", "lega"] },
+  { "name": "SQL Server", "level": 2, "projects": ["lega"] },
+  { "name": "CSS", "level": 3, "projects": ["01-charme"] }
+]

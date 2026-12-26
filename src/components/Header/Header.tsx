@@ -14,9 +14,9 @@ const LINKS = [
 export function Header() {
   return (
     <header className="site-header">
-      <a className="site-header__brand brand-btn" href="#inicio" data-text="guimas.dev">
-        <span className="brand-btn__actual">&nbsp;guimas.dev&nbsp;</span>
-        <span aria-hidden="true" className="brand-btn__hover">&nbsp;guimas.dev&nbsp;</span>
+      <a className="site-header__brand brand-btn" href="#inicio" data-text="guimas.site">
+        <span className="brand-btn__actual">&nbsp;guimas.site&nbsp;</span>
+        <span aria-hidden="true" className="brand-btn__hover">&nbsp;guimas.site&nbsp;</span>
       </a>
       <nav className="site-header__nav" aria-label="Principal">
         {LINKS.map((link) => (
